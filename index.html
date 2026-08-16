@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Loknayak Omeo Kumar Das English Academy (LOKDEA) | Best School in Guwahati</title>
+    <meta name="description" content="Welcome to LOKDEA - Loknayak Omeo Kumar Das English Academy, Guwahati. We provide world-class education and a secure learning environment in Sonitpur, Assam.">
+    <meta name="keywords" content="LOKDEA, lokdea.in, Loknayak Omeo Kumar Das English Academy, Best school in Sirajuli, Schools in Sonitpur Assam, Jatiya Bidyalaya admission">
+    <meta name="author" content="Loknayak Omeo Kumar Das English Academy">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://lokdea.in/">
+    <link rel="icon" type="image/png" sizes="512x512" href="https://lokdea.in/favicon.png">
+    <link rel="apple-touch-icon" href="https://lokdea.in/favicon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lokdea.in/">
+    <meta property="og:site_name" content="Loknayak Omeo Kumar Das English Academy">
+    <meta property="og:title" content="Loknayak Omeo Kumar Das English Academy (LOKDEA)">
+    <meta property="og:description" content="Excellence in Education at Sirajuli, Sonitpur. Discover our smart classrooms, advanced labs, and secure campus.">
+    <meta property="og:image" content="https://lokdea.in/assets/campus-cover.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Loknayak Omeo Kumar Das English Academy (LOKDEA)">
+    <meta name="twitter:description" content="Excellence in Education at Sirajuli, Sonitpur. Discover our smart classrooms and secure campus.">
+    <meta name="twitter:image" content="https://lokdea.in/assets/campus-cover.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Loknayak Omeo Kumar Das English Academy",
+      "alternateName": "LOKDEA",
+      "url": "https://lokdea.in/",
+      "logo": "https://lokdea.in/logo.png",
+      "foundingDate": "2016",
+      "telephone": "+91 88227 78233",
+      "email": "apjakjatiyavidyalaya@gmail.com",
+      "description": "A premier educational institution in Sirajuli, Sonitpur offering world-class facilities and holistic development.",
+      "image": "https://lokdea.in/assets/campus-cover.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Santi Chowk (Sirajuli)",
+        "addressLocality": "Sonitpur",
+        "addressRegion": "Assam",
+        "postalCode": "784117",
+        "addressCountry": "IN"
+      }
+    }
+    </script>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+        <div class="logo-area" onclick="navigateTo('home')" style="cursor: pointer;" title="Go to Home">
+            <img src="https://lh3.googleusercontent.com/u/0/d/1DDQ6K4IWtRrqop6qW1H_aTr7w2A5sd1S" alt="Logo" class="school-logo" loading="lazy">
+            <div class="school-title-box">
+                <span class="school-name">Loknayak Omeo Kumar Das English Academy</span>
+                <span class="est-year">ESTD. 2016</span> 
+            </div>
+        </div>
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><span class="material-icons">menu</span></button>
+        <nav class="top-nav" id="top-nav">
+            <button class="nav-btn active-link" onclick="navigateTo('home')" data-auth="public"><span class="material-icons">home</span> Home</button>
+            <button class="nav-btn" onclick="window.location.href='Marksheet updates.html'" data-auth="public">
+                <span class="material-icons">confirmation_number</span> Result
+            </button>
+            <button class="nav-btn" onclick="navigateTo('academics')" data-auth="public"><span class="material-icons">menu_book</span> Academics</button>
+            <button class="nav-btn" onclick="window.location.href='all assets/gallery.html'" data-auth="public">
+            <span class="material-icons">photo_library</span> Gallery
+            </button>
+            <button class="nav-btn" onclick="navigateTo('login-section')" data-auth="public" id="nav-login-btn"><span class="material-icons">admin_panel_settings</span> Admin Login</button>
+            
+            <button class="nav-btn" onclick="navigateTo('admin-dashboard')" data-auth="private"><span class="material-icons">dashboard</span> Dashboard</button>
+            <button class="nav-btn" onclick="navigateTo('admission-form-view')" data-auth="private"><span class="material-icons">how_to_reg</span> New Admission</button>
+            <button class="nav-btn" onclick="logout()" data-auth="private" style="color: #ff6b6b;"><span class="material-icons">logout</span> Logout</button>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="page active">
+            <div class="container">
+                <div class="slider-container">
+                    <div class="slides" id="slider-track">
+                        <div class="slide">
+                            <img src="assets/slider1.jpg" alt="Loknayak Omeo Kumar Das English Academy Campus in Guwahati, Kamrup" loading="lazy">
+                            <div class="slide-text"><h1>Excellence in Education</h1><p>Building tomorrow's leaders today.</p></div>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slider2.jpg" alt="Smart Classrooms at Best School in Assam" loading="lazy">
+                            <div class="slide-text"><h1>Inspirational Events</h1><p>Fostering innovation and critical thinking.</p></div>
+                        </div>
+                        <div class="slide">
+                            <img src="assets/slider3.jpg" alt="innovation with the motivational speakers" loading="lazy">
+                            <div class="slide-text"><h1>A Brighter Future</h1><p>Join our elite academic community.</p></div>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev" onclick="moveSlide(-1)">❮</button>
+                    <button class="slider-btn next" onclick="moveSlide(1)">❯</button>
+                </div>
+                <div class="notice-container">
+                    <div class="notice-title"><span class="material-icons">campaign</span> LATEST NOTICES</div>
+                    <div class="notice-content">
+                        <div class="notice-marquee">
+                            <span>Admission Open for Session 2026-27! Visit Office for details.</span>
+                            <span>Quarterly Exams starting from March 15th. Check syllabus in portal.</span>
+                            <span>Annual Sports Meet scheduled for next Friday. Prepare your teams!</span>
+                            <span>New Smart Classrooms inaugurated. Tech-driven learning begins.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 style="color:var(--primary-color);"><span class="material-icons" style="vertical-align: middle;">school</span> Why Choose Us?</h2>
+                <p>Delivering world-class education with state-of-the-art facilities and a holistic approach.</p>
+            </div>
+
+            <div class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="material-icons">groups</span><h2 class="counter" data-target="500">0</h2><p>Enrolled Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="material-icons">school</span><h2 class="counter" data-target="25">0</h2><p>Expert Faculty</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="material-icons">military_tech</span><h2 class="counter" data-target="15">0</h2><p>Years of Excellence</p>
+                    </div>
+                    <div class="stat-item percentage">
+                        <span class="material-icons">emoji_events</span><h2 class="counter" data-target="100">0</h2><p>Passing Result</p>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="principal-desk">
+                <div class="principal-image-box">
+                    <img src="images/principals.jpg" alt="The highly qualified principal" loading="lazy">
+                </div>
+                <div class="principal-msg">
+                    <h2><span class="material-icons" style="font-size: 2.2rem; color: var(--secondary-color);">format_quote</span> প্ৰধান শিক্ষকৰ একলম</h2>
+                    <p>"আমাৰ বিদ্যালয়খন শিক্ষাৰ এটা পবিত্ৰ মন্দিৰ। ইয়াত ছাত্ৰ-ছাত্ৰীসকলক কেৱল পাঠ্যপুথিৰ জ্ঞানেই নহয়, ভাল চৰিত্ৰ, নৈতিকতাৰ লগতে সামাজিক দায়িত্বৰ শিক্ষাও দিয়া হয়। আমাৰ লক্ষ্য হৈছে প্ৰতিজন ছাত্ৰ-ছাত্ৰীক সৎ, দায়িত্বশীল আৰু যোগ্য নাগৰিক হিচাপে গঢ়ি তোলা। শিক্ষকসকলৰ আন্তৰিক প্ৰচেষ্টা, অভিভাৱকসকলৰ সহযোগিতাৰে আমি বিদ্যালয়খন আগবঢ়াই নিয়াৰ চেষ্টা কৰি আছোঁ।"</p>
+                    <p>"আশা কৰোঁ আমাৰ বিদ্যালয়ৰ ছাত্ৰ-ছাত্ৰীসকলে ভৱিষ্যতে দেশ আৰু সমাজৰ বাবে এক উজ্জ্বল উদাহৰণ হৈ উঠিব।"</p>
+                    <div class="principal-signature">
+                        <h4>Abdullah Akand</h4><span>Head Master, LOKDEA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="principal-desk">
+                <div class="principal-image-box">
+                    <img src="images/directors.jpg" alt="The highly qualified principal" loading="lazy">
+                </div>
+                <div class="principal-msg">
+                    <h2><span class="material-icons" style="font-size: 2.2rem; color: var(--secondary-color);">format_quote</span> বিদ্যালয়ৰ সঞ্চালকৰ একলম</h2>
+                    <p>"বিদ্যালয় কেৱল পাঠদানৰ স্থান নহয়, ই ছাত্ৰ-ছাত্ৰীসকলৰ জীৱন গঢ়াৰ পবিত্ৰ ক্ষেত্ৰ। শৃঙ্খলা, পৰিশ্ৰম আৰু নৈতিক মূল্যবোধৰ জৰিয়তে আমি ছাত্ৰ-ছাত্ৰীসকলক উজ্জ্বল ভৱিষ্যতৰ পথত আগবঢ়াই নিব বিচাৰো।"</p>
+                    <div class="principal-signature">
+                        <h4>Habibur Rahman</h4><span>Director, LOKDEA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="facilities-section">
+                <h2><span class="material-icons" style="color: var(--secondary-color);">star</span> Our Elite Facilities</h2>
+                <div class="facilities-grid">
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">laptop_chromebook</span></div><h3>Smart Classrooms</h3><p>Interactive digital boards and modern teaching aids for a highly immersive learning experience.</p></div>
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">science</span></div><h3>Advanced Labs</h3><p>Fully equipped Science and Computer laboratories to provide practical, hands-on exposure.</p></div>
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">local_library</span></div><h3>Rich Library</h3><p>A vast collection of academic books, journals, and digital resources to inspire young readers.</p></div>
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">directions_bus</span></div><h3>Safe Transport</h3><p>Secure and highly reliable school bus facility covering all major routes for student convenience.</p></div>
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">sports_soccer</span></div><h3>Sports Complex</h3><p>Dedicated spaces and professional equipment for indoor and outdoor games to ensure physical fitness.</p></div>
+                    <div class="facility-card"><div class="facility-icon"><span class="material-icons">security</span></div><h3>24/7 Security</h3><p>High-definition CCTV surveillance and trained security personnel for a 100% safe campus environment.</p></div>
+
+                    <div class="facility-card" style="cursor: pointer; border: 2px solid var(--secondary-color);" onclick="window.location.href='all assets/gallery.html'">
+    <div class="facility-icon" style="background: var(--secondary-color); color: white;">
+        <span class="material-icons">collections</span>
+    </div>
+    <h3>Photo Gallery</h3>
+    <p>Take a visual tour of our beautiful campus, inspiring events, and vibrant student life.</p>
+</div>
+                </div>
+            </div>
+
+            <a href="https://wa.me/919957728935?text=Hello%20LOKDEA!%20I%20would%20like%20to%20know%20more%20about%20admissions." class="floating-whatsapp" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp-icon" loading="lazy"></a>
+        </section>
+
+        <section id="academics" class="page">
+            <div class="container">
+                <div class="academics-header">
+                    <h1><span class="material-icons" style="vertical-align: middle; font-size: 2.5rem; color: var(--secondary-color);">menu_book</span> Academic Programs</h1>
+                    <p>At Loknayak Omeo Kumar Das English Academy, we follow a scientifically designed curriculum that balances traditional values with modern, tech-driven pedagogy to build tomorrow's innovators.</p>
+                </div>
+
+                <div class="tab-container">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="switchTab(event, 'primary-wing')"><span class="material-icons">child_care</span> Primary Wing</button>
+                        <button class="tab-btn" onclick="switchTab(event, 'senior-wing')"><span class="material-icons">science</span> Senior Wing</button>
+                        <button class="tab-btn" onclick="switchTab(event, 'assessment')"><span class="material-icons">assignment</span> Assessment</button>
+                    </div>
+
+                    <div id="primary-wing" class="tab-content active">
+                        <div class="academic-grid">
+                            <div class="academic-text">
+                                <h2>Foundation Years (LKG - Class 5)</h2>
+                                <p>Our primary curriculum is designed around the 'Play-Way' method and experiential learning. We focus on building a strong foundation in languages, mathematics, and environmental awareness.</p>
+                                <ul>
+                                    <li>Activity-based interactive learning modules</li>
+                                    <li>Focus on phonetic skills, reading, and writing</li>
+                                    <li>Basic computer literacy from an early age</li>
+                                    <li>Engagement through Smart Classrooms</li>
+                                </ul>
+                            </div>
+                            <div class="academic-image"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80" alt="Primary" loading="lazy"></div>
+                        </div>
+                    </div>
+
+                    <div id="senior-wing" class="tab-content">
+                        <div class="academic-grid">
+                            <div class="academic-text">
+                                <h2>Middle & Senior Years (Class 6 - 10)</h2>
+                                <p>As students transition to higher classes, our focus shifts to concept-based learning, critical thinking, and practical applications in Science and Mathematics.</p>
+                                <ul>
+                                    <li>Strictly aligned with state educational boards</li>
+                                    <li>Practical experiments in Advanced Laboratories</li>
+                                    <li>IT skill development and logic building</li>
+                                    <li>Debates, seminars, and personality development</li>
+                                </ul>
+                            </div>
+                            <div class="academic-image"><img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=600&q=80" alt="Senior" loading="lazy"></div>
+                        </div>
+                    </div>
+
+                    <div id="assessment" class="tab-content">
+                        <div class="academic-grid">
+                            <div class="academic-text">
+                                <h2>Examination & Evaluation</h2>
+                                <p>We believe in Continuous and Comprehensive Evaluation (CCE) to ensure students are learning effectively without the stress of rote memorization.</p>
+                                <ul>
+                                    <li>Weekly unit tests for continuous tracking</li>
+                                    <li>Half-yearly and Annual Term Examinations</li>
+                                    <li>Project-based internal assignments</li>
+                                    <li>Regular Parent-Teacher Meetings (PTMs)</li>
+                                </ul>
+                            </div>
+                            <div class="academic-image"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80" alt="Exams" loading="lazy"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="login-section" class="page" data-nosnippet>
+            <div class="auth-wrapper">
+                <div class="auth-bg"></div><div class="auth-overlay"></div>
+                <div class="auth-card">
+                    <div class="auth-header"><h2><span class="material-icons" style="font-size: 2.2rem;">admin_panel_settings</span> Secure Login</h2><p style="color:#666; font-size:0.9rem;">Authorized Personnel Only</p></div>
+                    <form onsubmit="handleLogin(event)">
+                        <div class="form-group"><label>Admin Email ID</label><input type="email" id="loginEmail" class="form-control" required placeholder="admin@sakhanacademy.edu"></div>
+                        <div class="form-group"><label>Password</label><input type="password" id="loginPass" class="form-control" required placeholder="••••••••"></div>
+                        <button type="submit" class="btn-submit"><span class="material-icons">lock_open</span> Authenticate</button>
+                        <div class="loader" id="loginLoader">Verifying Credentials...</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="admin-dashboard" class="page" data-nosnippet>
+            <div style="text-align: center; margin-top: 30px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                    <button onclick="openQrModal()" style="background: linear-gradient(135deg, #4a6bff, #3b5bdb); color: white; border: none; padding: 15px 30px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(74, 107, 255, 0.3); transition: transform 0.2s;">
+                        <span class="material-icons" style="vertical-align: middle;">qr_code_2</span> Generate Daily QR
+                    </button>
+
+                    <button onclick="declareSchoolOff(event)" style="background: linear-gradient(135deg, #e74c3c, #c0392b); color: white; border: none; padding: 15px 30px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3); transition: transform 0.2s;">
+                        <span class="material-icons" style="vertical-align: middle;">event_busy</span> Declare School Off
+                    </button>
+                </div>
+
+                <div id="qrModalOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.4); backdrop-filter: blur(5px); z-index: 1000; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
+                    
+                    <div id="qrModalBox" style="background: white; width: 90%; max-width: 380px; padding: 30px; border-radius: 24px; box-shadow: 0 20px 50px rgba(0,0,0,0.2); text-align: center; transform: translateY(20px); transition: transform 0.3s ease;">
+                        
+                        <h2 style="color: var(--primary-color); margin-bottom: 5px; font-weight: 700; font-size: 1.4rem;">Staff Attendance</h2>
+                        <p id="qrDateText" style="color: #888; font-size: 0.9rem; margin-bottom: 20px; font-weight: 500;">Generating secure code...</p>
+                        
+                        <div style="background: #f8f9fc; padding: 20px; border-radius: 16px; margin-bottom: 25px; border: 1px dashed #caddff;">
+                            <div class="loader" id="qrLoader" style="border: 3px solid #f3f3f3; border-top: 3px solid #4a6bff; border-radius: 50%; width: 30px; height: 30px; animation: spin 1s linear infinite; margin: 50px auto; display: block;"></div>
+                            <img id="qrImage" src="" alt="Secure QR" style="display: none; width: 100%; max-width: 220px; height: auto; margin: 0 auto; border-radius: 8px;">
+                        </div>
+                        
+                        <button onclick="printQR()" style="width: 100%; background: #2ecc71; color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1rem; margin-bottom: 10px; box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);">
+                            <span class="material-icons" style="vertical-align: middle; font-size: 1.2rem;">print</span> Print For Today
+                        </button>
+                        
+                        <button onclick="closeQrModal()" style="width: 100%; background: #f1f3f5; color: #555; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1rem;">
+                            Close
+                        </button>
+                    </div>
+                </div>
+            <div class="container">
+                <div class="dashboard-header">
+                    <h1 style="color:var(--primary-color); margin-bottom: 5px;"><span class="material-icons">dashboard</span> Admin Dashboard</h1><p style="color: #555;">Welcome to the secure control panel. Your session is active.</p>
+                </div>
+                <div class="form-grid">
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('admission-form-view')"><span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">person_add</span><h3 style="margin-top: 10px; color: var(--primary-color);">New Admission</h3><p style="font-size: 0.9rem; color: #666;">Enroll a new student and generate receipt</p></div>
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('receipt-download-view')"><span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">receipt_long</span><h3 style="margin-top: 10px; color: var(--primary-color);">Admission Receipt</h3><p style="font-size: 0.9rem; color: #666;">Search by Class & ID to print</p></div>
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('database-records-view')"><span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">inventory</span><h3 style="margin-top: 10px; color: var(--primary-color);">Student Records</h3><p style="font-size: 0.9rem; color: #666;">View all admitted students list</p></div>
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('monthly-fee-view')"><span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">payments</span><h3 style="margin-top: 10px; color: var(--primary-color);">Student Monthly Fee</h3><p style="font-size: 0.9rem; color: #666;">Collect fees & generate receipt</p></div>
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('staff-management-menu')">
+                        <span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">badge</span>
+                        <h3 style="margin-top: 10px; color: var(--primary-color);">Staff Management</h3>
+                        <p style="font-size: 0.9rem; color: #666;">View all staff facilities</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="admission-form-view" class="page">
+            <div class="container">
+                <div class="admin-form-card">
+                    <h2 style="color:var(--primary-color); display:flex; align-items:center; gap:10px; border-bottom: 2px solid #eee; padding-bottom: 10px;"><span class="material-icons" style="font-size: 2rem;">how_to_reg</span> Official Admission Form</h2>
+                    <form onsubmit="handleAdmissionSubmit(event)" style="margin-top: 1.5rem;">
+                        <div class="section-title">Section A: Personal Details</div>
+                        <div class="form-grid">
+                            <div class="form-group"><label>Student Full Name</label><input type="text" id="stuName" class="form-control" required></div>
+                            <div class="form-group"><label>Date of Birth</label><input type="date" id="stuDob" class="form-control" required></div>
+                            <div class="form-group"><label>Father's Name</label><input type="text" id="fatName" class="form-control" required></div>
+                            <div class="form-group"><label>Mother's Name</label><input type="text" id="motName" class="form-control" required></div>
+                            <div class="form-group"><label>Parent Mobile No.</label><input type="tel" id="mobile" class="form-control" required pattern="[0-9]{10}"></div>
+                            <div class="form-group"><label>Aadhaar Card No.</label><input type="text" id="aadhaar" class="form-control" required></div>
+                            <div class="form-group" style="grid-column: 1 / -1;"><label>Present Address</label><input type="text" id="address" class="form-control" required></div>
+                            <div class="form-group">
+                                <label>Admission Class</label>
+                                <select id="admClass" class="form-control" required>
+                                    <option value="">-- Select Class --</option>
+                                    <option value="LKG">LKG</option><option value="UKG">UKG</option>
+                                    <option value="Class 1">Class 1</option><option value="Class 2">Class 2</option>
+                                    <option value="Class 3">Class 3</option><option value="Class 4">Class 4</option>
+                                    <option value="Class 5">Class 5</option><option value="Class 6">Class 6</option>
+                                    <option value="Class 7">Class 7</option><option value="Class 8">Class 8</option>
+                                    <option value="Class 9">Class 9</option><option value="Class 10">Class 10</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="section-title">Section B: Fee Structure (₹)</div>
+                        <div class="form-grid">
+                            <div class="form-group"><label>Admission Fee</label><input type="number" id="adFee" class="form-control fee-input" value="0" min="0" required></div>
+                            <div class="form-group"><label>Book Fee</label><input type="number" id="bkFee" class="form-control fee-input" value="0" min="0" required></div>
+                            <div class="form-group"><label>Computer Class Fee</label><input type="number" id="cpFee" class="form-control fee-input" value="0" min="0" required></div>
+                            <div class="form-group"><label>Examination Fee</label><input type="number" id="otFee" class="form-control fee-input" value="0" min="0" required></div>
+                            <div class="form-group"><label>Total Fee (Auto)</label><input type="number" id="totalFee" class="form-control" value="0" readonly style="background:#eee; font-weight:bold;"></div>
+                            <div class="form-group"><label>Paid Amount</label><input type="number" id="paidFee" class="form-control" value="0" min="0" required></div>
+                        </div>
+
+                        <div class="section-title">Section C: Document Uploads</div>
+                        <p style="font-size: 0.85rem; color: #666; margin-bottom: 15px;">Files will automatically upload to the secure server when selected. Max size: 1MB per file.</p>
+                        
+                        <div class="upload-grid">
+                            <label class="upload-box" id="box-urlDob">
+                                <input type="file" accept="image/*,.pdf" onchange="handleAsyncUpload(this, 'urlDob', 'DOB')">
+                                <span class="material-icons upload-icon">child_care</span>
+                                <div class="upload-text">Student Birth Certificate</div>
+                                <div class="upload-status status-pending" id="status-urlDob"><span class="material-icons" style="font-size:1rem;">touch_app</span> Select File</div>
+                            </label>
+
+                            <label class="upload-box" id="box-urlStuAadhaar">
+                                <input type="file" accept="image/*,.pdf" onchange="handleAsyncUpload(this, 'urlStuAadhaar', 'STU_AADHAAR')">
+                                <span class="material-icons upload-icon">badge</span>
+                                <div class="upload-text">Student Aadhaar Card</div>
+                                <div class="upload-status status-pending" id="status-urlStuAadhaar"><span class="material-icons" style="font-size:1rem;">touch_app</span> Select File</div>
+                            </label>
+
+                            <label class="upload-box" id="box-urlPhoto">
+                                <input type="file" accept="image/*" onchange="handleAsyncUpload(this, 'urlPhoto', 'PHOTO')">
+                                <span class="material-icons upload-icon">add_a_photo</span>
+                                <div class="upload-text">Student Passport Photo</div>
+                                <div class="upload-status status-pending" id="status-urlPhoto"><span class="material-icons" style="font-size:1rem;">touch_app</span> Select File</div>
+                            </label>
+
+                            <label class="upload-box" id="box-urlFatherAadhaar">
+                                <input type="file" accept="image/*,.pdf" onchange="handleAsyncUpload(this, 'urlFatherAadhaar', 'FATHER_AADHAAR')">
+                                <span class="material-icons upload-icon">person</span>
+                                <div class="upload-text">Father's Aadhaar Card</div>
+                                <div class="upload-status status-pending" id="status-urlFatherAadhaar"><span class="material-icons" style="font-size:1rem;">touch_app</span> Select File</div>
+                            </label>
+
+                            <label class="upload-box" id="box-urlMotherAadhaar">
+                                <input type="file" accept="image/*,.pdf" onchange="handleAsyncUpload(this, 'urlMotherAadhaar', 'MOTHER_AADHAAR')">
+                                <span class="material-icons upload-icon">face_3</span>
+                                <div class="upload-text">Mother's Aadhaar Card</div>
+                                <div class="upload-status status-pending" id="status-urlMotherAadhaar"><span class="material-icons" style="font-size:1rem;">touch_app</span> Select File</div>
+                            </label>
+                        </div>
+
+
+                        <button type="submit" class="btn-submit" style="margin-top: 1rem;"><span class="material-icons">save</span> Submit to Database & Print Receipt</button>
+                        <div class="loader" id="admLoader">Uploading Database & Generating Receipt...</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="receipt-download-view" class="page">
+            <div class="container">
+                <div class="admin-form-card" style="max-width: 500px; margin: 0 auto;">
+                    <h2 style="color:var(--primary-color); display:flex; align-items:center; gap:10px; border-bottom: 2px solid #eee; padding-bottom: 10px;"><span class="material-icons" style="font-size: 2rem;">search</span> Find & Download Receipt</h2>
+                    <form onsubmit="handleReceiptDownload(event)" style="margin-top: 1.5rem;">
+                        <div class="form-group">
+                            <label>Admission Class</label>
+                            <select id="searchClass" class="form-control" required>
+                                <option value="">-- Select Class --</option>
+                                <option value="LKG">LKG</option><option value="UKG">UKG</option>
+                                <option value="Class 1">Class 1</option><option value="Class 2">Class 2</option>
+                                <option value="Class 3">Class 3</option><option value="Class 4">Class 4</option>
+                                <option value="Class 5">Class 5</option><option value="Class 6">Class 6</option>
+                                <option value="Class 7">Class 7</option><option value="Class 8">Class 8</option>
+                                <option value="Class 9">Class 9</option><option value="Class 10">Class 10</option>
+                            </select>
+                        </div>
+                        <div class="form-group"><label>Student ID</label><input type="number" id="searchId" class="form-control" required placeholder="e.g. 101"></div>
+                        <button type="submit" class="btn-submit" style="margin-top: 1rem;"><span class="material-icons">download</span> Fetch & Download PDF</button>
+                        <div class="loader" id="searchLoader">Searching Database... Please wait.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="database-records-view" class="page">
+            <div class="container">
+                <div class="admin-form-card">
+                    <h2 style="color:var(--primary-color); display:flex; align-items:center; gap:10px; border-bottom: 2px solid #eee; padding-bottom: 10px;"><span class="material-icons" style="font-size: 2rem;">inventory</span> Class-wise Complete Student Records</h2>
+                    <form onsubmit="handleFetchRecords(event)" style="margin-top: 1.5rem; display: flex; gap: 1rem; align-items: flex-end; flex-wrap: wrap;">
+                        <div class="form-group" style="flex: 1; min-width: 250px; margin-bottom: 0;">
+                            <label>Select Class to View</label>
+                            <select id="viewClass" class="form-control" required>
+                                <option value="">-- Select Class --</option>
+                                <option value="LKG">LKG</option><option value="UKG">UKG</option>
+                                <option value="Class 1">Class 1</option><option value="Class 2">Class 2</option>
+                                <option value="Class 3">Class 3</option><option value="Class 4">Class 4</option>
+                                <option value="Class 5">Class 5</option><option value="Class 6">Class 6</option>
+                                <option value="Class 7">Class 7</option><option value="Class 8">Class 8</option>
+                                <option value="Class 9">Class 9</option><option value="Class 10">Class 10</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-submit" style="width: auto; padding: 0.8rem 1.5rem;"><span class="material-icons">visibility</span> View Records</button>
+                    </form>
+                    
+                    <div class="loader" id="dbLoader">Fetching records from secure database...</div>
+                    <div id="table-container" class="table-responsive" style="display: none;">
+                        <table class="data-table" id="studentTable">
+                            <thead><tr><th>Date</th><th>Student ID</th><th>Name</th><th>Mobile No.</th><th>Total Fee (Till Now)</th><th>Paid Fee (Overall)</th><th>Status</th></tr></thead>
+                            <tbody id="studentTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="monthly-fee-view" class="page">
+            <div class="container">
+                <div class="admin-form-card" style="max-width: 600px; margin: 0 auto;">
+                    <h2 style="color:var(--primary-color); display:flex; align-items:center; gap:10px; border-bottom: 2px solid #eee; padding-bottom: 10px;"><span class="material-icons" style="font-size: 2rem;">payments</span> Collect Monthly Fee</h2>
+                    
+                    <form onsubmit="handleFeeSearch(event)" style="margin-top: 1.5rem;">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Admission Class</label>
+                                <select id="feeClass" class="form-control" required>
+                                    <option value="">-- Select Class --</option>
+                                    <option value="LKG">LKG</option><option value="UKG">UKG</option>
+                                    <option value="Class 1">Class 1</option><option value="Class 2">Class 2</option>
+                                    <option value="Class 3">Class 3</option><option value="Class 4">Class 4</option>
+                                    <option value="Class 5">Class 5</option><option value="Class 6">Class 6</option>
+                                    <option value="Class 7">Class 7</option><option value="Class 8">Class 8</option>
+                                    <option value="Class 9">Class 9</option><option value="Class 10">Class 10</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label>Student ID</label><input type="number" id="feeStudentId" class="form-control" required placeholder="e.g. 101"></div>
+                        </div>
+                        <button type="submit" class="btn-submit"><span class="material-icons">search</span> Find Student Dues</button>
+                        <div class="loader" id="feeLoader">Fetching records...</div>
+                    </form>
+
+                    <div id="receiptPreview" class="receipt-preview">
+                        <h3>Section A (Student Details)</h3>
+                        <div class="preview-row"><span>Student Name:</span> <strong id="prevName"></strong></div>
+                        <div class="preview-row"><span>Parent's Name:</span> <strong id="prevParent"></strong></div>
+                        <div class="preview-row"><span>Class & ID:</span> <strong id="prevClassId"></strong></div>
+                        
+                        <h3 style="margin-top: 20px;">Section B (Fee Structure)</h3>
+                        <div class="preview-row"><span>Admission Due Fee:</span> <strong id="prevAdTotal"></strong></div>
+                        <div id="prevMonthsBreakdown"></div>
+                        
+                        <div class="preview-row bold"><span>Total Due Fee:</span> <span id="prevTotalDue" style="color: red;"></span></div>
+                        
+                        <form onsubmit="processFeePayment(event)" style="margin-top: 20px;">
+                            <div class="form-group">
+                                <label style="color: var(--primary-color); font-weight: bold;">Enter Amount Received (Rs.)</label>
+                                <input type="number" id="feeAmountReceived" class="form-control" required min="1" oninput="calculateIndexedDue()">
+                            </div>
+                            <div class="preview-row bold" style="background: #eef; padding: 10px; border-radius: 4px;">
+                                <span>Automatic Total Due Fee Indexed:</span> <span id="prevIndexedDue" style="color: var(--primary-color);"></span>
+                            </div>
+                            <input type="hidden" id="feeRowIndex">
+                            <button type="submit" class="btn-submit" style="background: #28a745; margin-top:15px;"><span class="material-icons">verified</span> Payment Received</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="gpayOverlay" class="gpay-overlay">
+                <div class="success-checkmark">
+                    <div class="check-icon"><span class="icon-line line-tip"></span><span class="icon-line line-long"></span><div class="icon-circle"></div><div class="icon-fix"></div></div>
+                </div>
+                <h2 style="color:#4CAF50; margin-top:20px; font-family:sans-serif;">Payment Successful!</h2><p>Downloading Receipt...</p>
+            </div>
+        </section>
+
+        <section id="staff-management-menu" class="page">
+            <div class="container">
+                <div class="dashboard-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap; gap: 15px;">
+                    <div>
+                        <h1 style="color:var(--primary-color); margin-bottom: 5px;"><span class="material-icons">badge</span> Staff Management System</h1>
+                        <p style="color: #555;">Manage employee enrollment, records, and payroll from here.</p>
+                    </div>
+                    <button onclick="navigateTo('admin-dashboard')" class="btn-submit" style="width:auto; padding:10px 20px; background:#6c757d; border-radius: 8px;">
+                        <span class="material-icons">arrow_back</span> Back to Dashboard
+                    </button>
+                </div>
+                
+                <div class="form-grid">
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('staff-enrollment-view')">
+                        <span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">person_add_alt_1</span>
+                        <h3 style="margin-top: 10px; color: var(--primary-color);">Staff Enrollment</h3>
+                        <p style="font-size: 0.9rem; color: #666;">Register a new teacher or staff</p>
+                    </div>
+                    <div class="admin-form-card" style="text-align: center; cursor: pointer;" onclick="navigateTo('staff-records-view'); fetchStaffRecords();">
+                        <span class="material-icons" style="font-size: 4rem; color: var(--primary-color);">groups</span>
+                        <h3 style="margin-top: 10px; color: var(--primary-color);">View All Staff</h3>
+                        <p style="font-size: 0.9rem; color: #666;">Check staff list & details</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="staff-enrollment-view" class="page">
+            <div class="container">
+                <div class="dashboard-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap; gap: 15px;">
+                    <div>
+                        <h1 style="color:var(--primary-color); margin-bottom: 5px;"><span class="material-icons">person_add</span> Staff Enrollment</h1>
+                        <p style="color: #555;">Create a new profile and generate app login credentials.</p>
+                    </div>
+                    <button onclick="navigateTo('staff-management-menu')" class="btn-submit" style="width:auto; padding:10px 20px; background:#6c757d; border-radius: 8px;">
+                        <span class="material-icons">arrow_back</span> Back to Menu
+                    </button>
+                </div>
+                
+                <div class="admin-form-card">
+                    <form onsubmit="handleStaffEnrollment(event)" style="margin-top: 1rem;">
+                        <div class="section-title">Official Details</div>
+                        <div class="form-grid">
+                            <div class="form-group"><label>Staff Full Name</label><input type="text" id="staffName" class="form-control" required placeholder="e.g. John Doe"></div>
+                            <div class="form-group"><label>Mobile Number (App Login ID)</label><input type="tel" id="staffPhone" class="form-control" required pattern="[0-9]{10}" placeholder="10-digit mobile no"></div>
+                            <div class="form-group"><label>App Login Password</label><input type="text" id="staffPass" class="form-control" required placeholder="Set a secure password"></div>
+                            <div class="form-group">
+                                <label>Designation / Role</label>
+                                <select id="staffRole" class="form-control" required>
+                                    <option value="">-- Select Role --</option>
+                                    <option value="Teacher">Teacher</option>
+                                    <option value="Accountant">Accountant</option>
+                                    <option value="Admin Staff">Admin Staff</option>
+                                    <option value="Support Staff">Support Staff</option>
+                                </select>
+                            </div>
+                            <div class="form-group"><label>Basic Salary (₹)</label><input type="number" id="staffSalary" class="form-control" required min="0" placeholder="e.g. 15000"></div>
+                        </div>
+                        <button type="submit" class="btn-submit" style="margin-top: 1rem;">
+                            <span class="material-icons">how_to_reg</span> Register Staff Member
+                        </button>
+                        <div class="loader" id="staffLoader" style="display:none; text-align:center; margin-top:10px; color:var(--primary-color);">Encrypting & Saving to Database...</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="staff-records-view" class="page">
+            <div class="container">
+                <div class="dashboard-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap; gap: 15px;">
+                    <div>
+                        <h1 style="color:var(--primary-color); margin-bottom: 5px;"><span class="material-icons">groups</span> Staff Records</h1>
+                        <p style="color: #555;">Complete list of all registered teachers and staff members.</p>
+                    </div>
+                    <div>
+                        <button onclick="fetchStaffRecords()" class="btn-submit" style="display:inline-flex; width:auto; padding:10px 15px; background:#2ecc71; margin-right:10px; border-radius: 8px;">
+                            <span class="material-icons">refresh</span> Refresh
+                        </button>
+                        <button onclick="navigateTo('staff-management-menu')" class="btn-submit" style="display:inline-flex; width:auto; padding:10px 15px; background:#6c757d; border-radius: 8px;">
+                            <span class="material-icons">arrow_back</span> Back
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="admin-form-card">
+                    <div class="loader" id="staffListLoader" style="display:none; text-align:center; color:var(--primary-color);">Fetching secure records...</div>
+                    <div id="staffTableContainer" class="table-responsive" style="display: none;">
+                        <table class="data-table" id="staffTable">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Mobile (Login ID)</th>
+                                    <th>App Password</th>
+                                    <th>Designation</th>
+                                    <th>Basic Salary</th>
+                                    <th style="text-align: center;">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="staffTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="customConfirmOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(5px); z-index: 9999; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
+        <div id="customConfirmBox" style="background: white; width: 90%; max-width: 400px; padding: 30px; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.2); text-align: center; transform: translateY(20px); transition: transform 0.3s ease;">
+            <span class="material-icons" id="confirmIcon" style="font-size: 4.5rem; color: #e74c3c; margin-bottom: 10px;">warning_amber</span>
+            <h2 id="confirmTitle" style="color: #333; margin-bottom: 10px; font-weight: 700; font-size: 1.5rem;">Are you sure?</h2>
+            <p id="confirmMessage" style="color: #666; margin-bottom: 25px; line-height: 1.5; font-size: 0.95rem;">Action cannot be undone.</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <button id="confirmCancelBtn" style="flex: 1; background: #f1f3f5; color: #555; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1rem; transition: background 0.2s;">Cancel</button>
+                <button id="confirmProceedBtn" style="flex: 1; background: #e74c3c; color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1rem; box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3); transition: transform 0.2s;">Yes, Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="customAlertOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(5px); z-index: 9999; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease;">
+        <div id="customAlertBox" style="background: white; width: 90%; max-width: 380px; padding: 30px; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.2); text-align: center; transform: translateY(20px); transition: transform 0.3s ease;">
+            <span class="material-icons" id="alertIcon" style="font-size: 4.5rem; margin-bottom: 10px;">info</span>
+            <h2 id="alertTitle" style="margin-bottom: 10px; font-weight: 700; font-size: 1.5rem;">Notice</h2>
+            <p id="alertMessage" style="color: #666; margin-bottom: 25px; line-height: 1.5; font-size: 0.95rem;">Message goes here.</p>
+            <button onclick="closeCustomAlert()" style="width: 100%; background: #4a6bff; color: white; border: none; padding: 14px; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 1rem; box-shadow: 0 4px 15px rgba(74, 107, 255, 0.3);">OK</button>
+        </div>
+    </div>
+    <div id="premium-receipt-template" style="display: none;">
+        <div class="receipt-print-wrapper">
+            <div class="receipt-print-inner">
+                <div class="receipt-print-content">
+                    <div class="receipt-layer">
+                        
+                        <div style="text-align: center; margin-bottom: 10px; width: 100%;">
+                            <h1 style="font-family: 'Playfair Display', serif; color: #0f2c59; font-size: 38px; margin: 0; font-weight: 700;">LOKDEA</h1>
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f2c59; padding-bottom: 15px; margin-bottom: 20px; margin-top: 15px;">
+                            
+                            <div style="width: 100px; height: 100px; border: 2px dashed #e2e8f0; border-radius: 50%; display: flex; align-items: center; justify-content: center; overflow: hidden; background: white; padding: 5px;">
+                                <img src="https://lh3.googleusercontent.com/u/0/d/1DDQ6K4IWtRrqop6qW1H_aTr7w2A5sd1S" alt="School Logo" style="width: 100%; height: 100%; object-fit: contain;">
+                            </div>
+                            
+                            <div style="flex: 1; text-align: center; padding: 0 15px;">
+                                <p style="margin: 0; font-size: 15px; color: #4b5563; font-weight: bold;">ESTD - 2016</p>
+                                <p style="margin: 5px 0; font-size: 14px; color: #4b5563;">Molanpukhuri, Sirajuli, Sonitpur, Assam - 784117</p>
+                                <p style="margin-top: 15px; font-weight: 800; letter-spacing: 3px; color: #c5a880; font-size: 24px; margin-bottom: 0;">OFFICIAL ADMISSION RECEIPT</p>
+                            </div>
+
+                            <div style="display: flex; flex-direction: column; align-items: center;">
+                                <div style="width: 90px; height: 110px; border: 2px solid #0f2c59; background: #f8fafc; padding: 3px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                                    <img id="print-photo" src="" alt="Student Photo" style="width: 100%; height: 100%; object-fit: cover; display: none;">
+                                    <div id="print-photo-placeholder" style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #ccc; font-size: 10px; text-align: center;">No Photo<br>Uploaded</div>
+                                </div>
+                                <div style="font-size: 10px; font-weight: 700; color: #4b5563; margin-top: 5px;">STUDENT ID</div>
+                                <div id="print-id" style="font-family: monospace; font-size: 16px; font-weight: 700; color: #ef4444;">---</div>
+                            </div>
+                        </div>
+
+                        <div style="text-align: right; font-weight: bold; color: #0f2c59; font-size: 14px; margin-bottom: 15px;">
+                            Date: <span id="print-date"></span>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; row-gap: 15px; margin-bottom: 30px; background: rgba(255, 255, 255, 0.8);">
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Student Name:</strong><span id="print-name" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Admission Class:</strong><span id="print-class" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Date of Birth:</strong><span id="print-dob" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Mobile No:</strong><span id="print-mobile" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Father's Name:</strong><span id="print-father" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                            <div style="display: flex; font-size: 14px; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px;">
+                                <strong style="width: 130px; color: #0f2c59;">Mother's Name:</strong><span id="print-mother" style="flex: 1; color: #1f2937; font-weight: 600;"></span>
+                            </div>
+                        </div>
+
+                        <table style="width: 100%; border-collapse: collapse; margin-bottom: 40px; background: rgba(255, 255, 255, 0.9);">
+                            <thead>
+                                <tr>
+                                    <th style="background: #E0DEDE; color: #0646A1; font-weight: 600; padding: 12px; font-size: 14px; border: 1px solid grey; text-align: left;">Fee Particulars</th>
+                                    <th style="background: #E0DEDE; color: #0646A1; font-weight: 600; padding: 12px; font-size: 14px; border: 1px solid grey; text-align: center; width: 150px;">Amount (₹)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937;">Admission Fee</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937; text-align: center;" id="print-adFee"></td>
+                                </tr>
+                                <tr style="background-color: rgba(243, 244, 246, 0.4);">
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937;">Book Fee</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937; text-align: center;" id="print-bkFee"></td>
+                                </tr>
+                                <tr>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937;">Computer Class Fee</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937; text-align: center;" id="print-cpFee"></td>
+                                </tr>
+                                <tr style="background-color: rgba(243, 244, 246, 0.4);">
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937;">Examination Fee</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #1f2937; text-align: center;" id="print-otFee"></td>
+                                </tr>
+                                <tr style="background-color: rgba(248, 250, 252, 0.9); font-weight: 700;">
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #0f2c59; text-align: right;">GRAND TOTAL</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 16px; color: #0f2c59; text-align: center;" id="print-totalFee"></td>
+                                </tr>
+                                <tr style="background-color: rgba(248, 250, 252, 0.9); font-weight: 700;">
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 14px; color: #059669; text-align: right;">AMOUNT PAID</td>
+                                    <td style="border: 1px solid #cbd5e0; padding: 10px 12px; font-size: 16px; color: #059669; text-align: center;" id="print-paidFee"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                        <div style="display: flex; justify-content: space-between; margin-top: auto; padding-top: 50px;">
+                            <div style="text-align: center; width: 250px;">
+                                <div style="border-top: 1px solid #0f2c59; padding-top: 8px; font-size: 14px; font-weight: 600; color: #0f2c59;">Parent/Guardian Signature</div>
+                            </div>
+                            <div style="text-align: center; width: 250px;">
+                                <div style="border-top: 1px solid #0f2c59; padding-top: 8px; font-size: 14px; font-weight: 600; color: #0f2c59;">Authorized Signature</div>
+                                <div style="font-size: 11px; color: #4b5563; margin-top: 3px;">LOKDEA</div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 30px; padding-top: 15px; border-top: 1px dashed #c5a880; font-size: 13px; color: #0f2c59;">
+                            <span style="font-weight: 600; color: #1f2937;">* Keep this receipt safely for future reference.</span>
+                            <span style="font-family: 'Playfair Display', serif; font-style: italic;">Official Website: https://lokdea.in/</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3><span class="material-icons">info</span> About Us</h3>
+                <p>Founded on principles of integrity and academic rigor, Loknayak Omeo Kumar Das English Academy provides a holistic learning environment. We bridge the gap between complex theoretical knowledge and practical, real-world applications.</p>
+            </div>
+            <div class="footer-col">
+                <h3><span class="material-icons">contact_support</span> Contact Support</h3>
+                <p><span class="material-icons" style="font-size:1rem; vertical-align:middle;">location_on</span> Molan Pukhuri Gaon, Sirajuli, Dhekiajuli, Sonitpur (Assam), PIN - 784117</p>
+                <p><span class="material-icons" style="font-size:1rem; vertical-align:middle;">phone</span> +91 8822778233</p>
+                <p><span class="material-icons" style="font-size:1rem; vertical-align:middle;">email</span> contact@lokdea.in</p>
+
+                <div style="display: flex; justify-content: center; margin-top: 50px;">
+                    <div style="display: inline-flex; align-items: center; background: rgba(255, 255, 255, 0.08); padding: 6px 18px; border-radius: 50px; border: 1px solid rgba(241, 196, 15, 0.3);  backdrop-filter: blur(5px); transition: transform 0.3s ease; cursor: default;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='translateY(0)'">
+        
+                    <span class="material-icons" style="color: #f1c40f; font-size: 1.3rem; margin-right: 8px;">visibility</span>
+        
+                    <span style="color: #ffffff; font-size: 0.85rem; font-weight: 600; letter-spacing: 1.5px; margin-right: 12px; font-family: 'Segoe UI', sans-serif;">LIVE VIEWS</span>
+        
+                    <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fapjakjb.in%2Fofficial&countColor=%23f1c40f&style=flat-square " alt="Visitor Counter" style="border-radius: 15px; height: 25px;">       
+                    </div>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3><span class="material-icons">map</span> Find Us Here</h3>
+                <div class="map-container" style="margin-top: 10px; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3564.2749242098466!2d92.4004951!3d26.7036627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375b350b772fe137%3A0x7f23698f76a529e3!2sDr.%20APJ%20ABDUL%20KALAM%20JATIYA%20BIDYALAYA!5e0!3m2!1sen!2sin!4v1772785703672!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="200" 
+                        style="border:0; display: block;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom"> <strong>Loknayak Omeo Kumar Das English Academy (LOKDEA)</strong> © 2026. Securely Engineered by <a href="https://www.instagram.com/sahabbarali_08/" target="_blank" rel="noopener noreferrer" style="color: yellow; text-decoration: none;"><strong>SA Khan</strong></a></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
+
+
+
